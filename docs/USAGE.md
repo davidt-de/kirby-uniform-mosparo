@@ -329,7 +329,7 @@ Snippets provide reusable, customizable components.
 |-----------|------|---------|-------------|
 | `id` | string | `'mosparo-box'` | Container element ID |
 | `class` | string | `'mosparo-box'` | CSS class(es) |
-| `data` | array | `[]` | Custom data attributes |
+| `attributes` | array | `[]` | Custom data attributes |
 
 **Basic Usage:**
 
@@ -356,7 +356,7 @@ Snippets provide reusable, customizable components.
 ```php
 <?= snippet('mosparo-field', [
     'id' => 'contact-mosparo',
-    'data' => [
+    'attributes' => [
         'theme' => 'dark',
         'size' => 'compact',
     ],

@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PHP Version](https://img.shields.io/badge/PHP-%5E8.0-8892BF.svg)](composer.json)
-[![Kirby Version](https://img.shields.io/badge/Kirby-3.5%2B%20%7C%204.x%20%7C%205.x-green.svg)](https://getkirby.com)
+[![Kirby Version](https://img.shields.io/badge/Kirby-3.5%2B%20%7C%204.x%20%7C%205.x%20%7C%206.x-green.svg)](https://getkirby.com)
 
 > Privacy-friendly, GDPR-compliant spam protection for [Kirby Uniform](https://github.com/mzur/kirby-uniform) forms using [Mosparo](https://mosparo.io).
 
@@ -31,8 +31,8 @@ This plugin integrates Mosparo spam protection with Kirby Uniform forms. Mosparo
 ## Requirements
 
 - PHP 8.0 or higher
-- Kirby CMS 3.5+, 4.x, or 5.x
-- [Kirby Uniform](https://github.com/mzur/kirby-uniform) plugin ^5.0
+- Kirby CMS 3.5+, 4.x, 5.x, or 6.x (Kirby 6 requires Uniform 6 and PHP 8.3+)
+- [Kirby Uniform](https://github.com/mzur/kirby-uniform) plugin ^5.0 or ^6.0
 - A Mosparo account ([mosparo.io](https://mosparo.io) or self-hosted)
 
 ## Installation

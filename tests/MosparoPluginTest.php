@@ -57,6 +57,7 @@ class MosparoPluginTest extends TestCase
     {
         $plugin = new MosparoPlugin();
 
-        $this->assertEquals('1.0.0', $plugin->getVersion());
+        $this->assertEquals(MosparoPlugin::VERSION, $plugin->getVersion());
+        $this->assertEquals(json_decode(file_get_contents(__DIR__ . '/../composer.json'))->version, MosparoPlugin::VERSION);
     }
 }

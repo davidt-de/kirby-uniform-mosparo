@@ -27,7 +27,7 @@ class MosparoPlugin
     /**
      * Plugin version
      */
-    public const VERSION = '1.0.4';
+    public const VERSION = '1.1.0';
 
     /**
      * Register plugin extensions with Kirby

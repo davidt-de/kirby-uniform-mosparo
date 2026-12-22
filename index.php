@@ -8,7 +8,7 @@
  *
  * Plugin Name: davidt-de/uniform-mosparo
  * Description: Mosparo spam protection for Kirby Uniform forms
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author: Patrick Davidt
  * License: MIT
  *
@@ -33,7 +33,7 @@ if (!class_exists(Uniform\Mosparo\MosparoPlugin::class)) {
         require_once $autoloadFile;
     }
 }
-use Kirby\Cms\Kirby;
+use Kirby\Cms\App as Kirby;
 use Uniform\Mosparo\MosparoPlugin;
 
 // Defensive coding: only register if we're in a Kirby context

@@ -7,8 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-22
+
 ### Added
-- Placeholder for future changes
+- Support for Kirby 6 and Kirby Uniform 6.
+
+### Fixed
+- The plugin now registers with Kirby. `index.php` checked for a non-existent class, so options, snippets and translations were never loaded.
+- `mosparo-field` snippet: custom attributes are now passed as `attributes`, because `data` is used by Kirby itself.
+- Require `getkirby/composer-installer`, so Composer installs the plugin to `site/plugins/uniform-mosparo` as documented.
+
+### Upgrade note
+- After updating, the package moves from `vendor/davidt-de/kirby-uniform-mosparo` to `site/plugins/uniform-mosparo`. Remove any manual `require` of its `index.php` from your config.
 
 ## [1.0.4] - 2026-05-23
 
